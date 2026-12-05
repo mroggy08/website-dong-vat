@@ -1,0 +1,1348 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Động Vật Quý Hiếm - Bảo Vệ Sự Sống</title>
+    <style>
+* {margin: 0;padding: 0;box-sizing: border-box;font-family: "Arial", sans-serif;}:root {--primary: #2c5f2d;--secondary: #97bc62;--dark: #1b4332;--light: #f8f9fa;--accent: #e67e22;}body {background-color: #f0f7f0;color: #333;line-height: 1.6;}body.no-scroll {overflow: hidden;}header {min-height: 300px;display: flex;flex-direction: column;align-items: center;justify-content: center;padding: 3.5rem 2rem;text-align: center;background:
+                linear-gradient(110deg, rgba(13, 48, 35, 0.94), rgba(34, 91, 55, 0.78)),
+                url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1800&q=85") center/cover;}header h1 {width: auto;max-width: 100%;white-space: normal;}header p {font-size: 1.2rem;opacity: 0.9;}nav {background: white;box-shadow: 0 2px 5px rgba(0,0,0,0.1);position: sticky;top: 0;z-index: 100;}nav ul {list-style: none;display: flex;justify-content: center;flex-wrap: wrap;}nav a {display: block;padding: 1rem 1.5rem;color: var(--dark);text-decoration: none;font-weight: bold;transition: all 0.3s;}nav a:hover {background: var(--secondary);color: white;}.container {width: 100%;max-width: 1200px;margin: 0 auto;padding: 2rem;}.intro {scroll-margin-top: 70px;}.hero-cta {display: inline-block;padding: 0.85rem 1.5rem;border-radius: 999px;background: #a8cf78;color: #173b29;text-decoration: none;font-weight: bold;transition: transform 0.2s, background 0.2s;}.hero-cta:hover {background: #c4e49b;transform: translateY(-2px);}#gioithieu, #danhsach, #baove {scroll-margin-top: 70px;}.intro > p {margin-top: 0.8rem;}.intro-insights,
+        .status-guide-grid {display: grid;grid-template-columns: repeat(3, minmax(0, 1fr));align-items: stretch;}.intro-insights {display: grid;grid-template-columns: repeat(3, minmax(0, 1fr));gap: 1rem;margin-top: 1.6rem;}.insight-card {background: #f2f8f0;border: 1px solid #e0ecdc;border-radius: 12px;padding: 1.1rem;}.insight-card .insight-icon {display: block;font-size: 1.6rem;margin-bottom: 0.45rem;}.insight-card h3 {color: var(--dark);font-size: 1rem;margin-bottom: 0.35rem;}.insight-card p {font-size: 0.94rem;line-height: 1.55;}.status-guide {margin-top: 1.6rem;padding-top: 1.2rem;border-top: 1px solid #e5ece3;}.status-guide h3 {color: var(--dark);margin-bottom: 0.8rem;}.status-guide-grid {display: grid;grid-template-columns: repeat(4, minmax(0, 1fr));gap: 0.8rem;}.status-guide-item {display: flex;align-items: flex-start;gap: 0.65rem;background: #fafcf9;border-radius: 10px;padding: 0.8rem;font-size: 0.9rem;}.status-dot {flex: 0 0 13px;width: 13px;height: 13px;margin-top: 0.25rem;border-radius: 50%;}.status-dot.critical {background: #e94b55;}.status-dot.endangered {background: #ff8b4a;}.status-dot.vulnerable {background: #f2c94c;}.status-dot.near-threatened {background: #91a84b;}@media (max-width: 768px) {.modal {width: 94vw;max-width: 94vw;height: 88vh;}.modal-photo {flex: 0 0 320px;height: 320px;max-height: 320px;}.modal-photo img {height: 190px;max-height: 190px;}}@media (max-width: 520px) {header h1 {width: 100%;max-width: 100%;white-space: normal;font-size: clamp(1.35rem, 6vw, 1.8rem);}.intro-insights,
+            .status-guide-grid {grid-template-columns: 1fr;gap: 0.65rem;}.insight-card,
+            .status-guide-item {padding: 0.75rem;min-width: 0;font-size: 0.88rem;}}.hint {text-align: center;color: #5b7a5c;margin: -1rem 0 2rem;font-style: italic;}.animals-grid {display: grid;grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));gap: 2rem;}.animal-card {background: white;border-radius: 12px;overflow: hidden;box-shadow: 0 4px 12px rgba(0,0,0,0.08);transition: transform 0.3s, box-shadow 0.3s;cursor: pointer;}.animal-card:hover,
+        .animal-card:focus-visible {transform: translateY(-5px);box-shadow: 0 8px 20px rgba(0,0,0,0.12);outline: none;}.animal-card:focus-visible {outline: 3px solid var(--accent);}.animal-img {height: 210px;padding: 0;background: #edf4e9;display: flex;align-items: center;justify-content: center;overflow: hidden;position: relative;isolation: isolate;}.animal-img img {display: block;width: 100%;height: 100%;object-fit: cover;object-position: center;position: relative;z-index: 1;transition: transform 0.3s ease;}.animal-card:hover .animal-img img {transform: scale(1.035);}.animal-fallback {color: #56735c;font-size: .9rem;text-align: center;padding: 1rem;}.animal-content {padding: 0.9rem 1.2rem 1.2rem;}.animal-content h3 {color: var(--dark);margin-bottom: 0.8rem;font-size: 1.4rem;}.status {display: inline-block;padding: 0.3rem 0.8rem;border-radius: 20px;font-size: 0.85rem;font-weight: bold;margin-bottom: 1rem;}.status-critical {background: #ffebee;color: #c62828;}.status-endangered {background: #fff3e0;color: #e65100;}.status-vulnerable {background: #fff8e1;color: #9a6b00;}.status-near-threatened {background: #f1f5d8;color: #65752a;}.more {display: inline-block;margin-top: 0.8rem;color: var(--primary);font-weight: bold;font-size: 0.95rem;}.conservation {background: linear-gradient(135deg, #eaf5e9, #d7ebd6);padding: 2rem;border-radius: 16px;margin-top: 3rem;border: 1px solid #c8dfc7;}.conservation h2 {color: var(--dark);margin-bottom: .55rem;}.conservation-lead {color: #45634a;margin-bottom: 1.35rem;}.conservation-layout {display: grid;grid-template-columns: minmax(0, 1.5fr) minmax(250px, .85fr);gap: 1.25rem;align-items: start;}.pledge-panel, .hotline-panel {background: rgba(255,255,255,.9);border: 1px solid #dce9dc;border-radius: 13px;padding: 1.2rem;box-shadow: 0 4px 14px rgba(27,67,50,.06);}.pledge-panel h3, .hotline-panel h3 {color: var(--dark);margin-bottom: .85rem;}.pledge-list {display: grid;gap: .65rem;}.pledge-item {display: flex;align-items: flex-start;gap: .7rem;padding: .75rem .8rem;border-radius: 10px;background: #f5faf4;border: 1px solid #e3eee1;cursor: pointer;transition: background .2s, border-color .2s;}.pledge-item:hover {background: #edf7eb;border-color: #b8d5b5;}.pledge-item input {width: 18px;height: 18px;margin-top: 2px;accent-color: var(--primary);flex: 0 0 auto;}.pledge-item span {color: #294b34;line-height: 1.45;}.pledge-progress-head {display:flex;justify-content:space-between;gap:1rem;margin: 1rem 0 .45rem;color: var(--dark);font-size: .92rem;font-weight: 700;}.pledge-progress {height: 10px;background: #e4eee2;border-radius: 99px;overflow: hidden;}.pledge-progress-bar {width:0;height:100%;background: linear-gradient(90deg,#78a94e,#2c7a42);border-radius:99px;transition:width .25s ease;}.pledge-actions {display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1rem;}.pledge-button {border:0;border-radius:999px;padding:.75rem 1.15rem;color:white;background:var(--primary);font-weight:700;cursor:pointer;transition:transform .2s, background .2s;}.pledge-button:hover {background:var(--dark);transform:translateY(-1px);}.pledge-button:disabled {opacity:.5;cursor:not-allowed;transform:none;}.pledge-reset, .hotline-copy {border:1px solid #c9dac7;border-radius:999px;padding:.7rem 1rem;color:#365b3d;background:white;cursor:pointer;}.pledge-result {display:none;margin-top:1rem;padding:1rem;border-radius:11px;background:#edf7e9;border:1px solid #b8d9b1;color:#285632;}.pledge-result.show {display:block;animation:fadeIn .25s;}.pledge-result strong {display:block;margin-bottom:.25rem;font-size:1.05rem;}.hotline-panel p {color:#4b6250;margin-bottom:.8rem;}.hotline-number {display:inline-block;font-size:1.5rem;font-weight:800;color:var(--primary);text-decoration:none;margin:.15rem 0 .6rem;}.hotline-note, .hotline-copy-status {font-size:.84rem;color:#657568;}.hotline-copy {border-radius:9px;padding:.55rem .8rem;font-weight:600;}.hotline-copy-status {min-height:1.2em;margin-top:.4rem !important;}@media (max-width: 760px) {.conservation {padding:1.2rem;}.conservation-layout {grid-template-columns:1fr;}}footer {background: var(--dark);color: white;text-align: center;padding: 2rem;margin-top: 3rem;}.modal-overlay {position: fixed;inset: 0;background: rgba(0, 0, 0, 0.65);display: none;align-items: center;justify-content: center;padding: 1rem;z-index: 1000;}.modal-overlay.open {display: flex;animation: fadeIn 0.25s;}.modal {width: min(780px, calc(100vw - 48px));max-width: 780px;height: min(680px, 84vh);}.modal-close {position: absolute;top: 12px;right: 12px;width: 40px;height: 40px;border: none;border-radius: 50%;background: rgba(0,0,0,0.55);color: white;font-size: 1.5rem;line-height: 1;cursor: pointer;z-index: 2;transition: background 0.2s;}.modal-close:hover {background: var(--accent);}.modal-photo {order: 0;flex: 0 0 240px;width: 100%;height: 240px;min-height: 0;max-height: 240px;min-width: 0;padding: 0;background: #edf4e9;display: flex;align-items: center;justify-content: center;overflow: hidden;}.modal-photo img {display: block;width: 100%;height: 240px;max-width: none;max-height: 240px;object-fit: cover;object-position: center;margin: 0;padding: 0;border: 0;}.modal-body {order: 1;flex: 1 1 auto;min-height: 0;min-width: 0;overflow-y: auto;}.modal-body h2 {color: var(--dark);font-size: 1.8rem;}.sci-name {color: #6b7f6c;font-style: italic;margin-bottom: 0.8rem;}.modal-body .desc {margin: 1rem 0 1.2rem;}.info-list {display: grid;grid-template-columns: 1fr 1fr;gap: 0.8rem;}.info-item {background: #f0f7f0;border-left: 4px solid var(--secondary);border-radius: 8px;padding: 0.7rem 1rem;}.info-item b {display: block;color: var(--dark);font-size: 0.9rem;margin-bottom: 0.2rem;}.info-item.wide {grid-column: 1 / -1;}.fun-fact {margin-top: 1rem;background: #fff8e1;border-left: 4px solid var(--accent);border-radius: 8px;padding: 0.8rem 1rem;}@keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }@keyframes popUp {
+            from { transform: translateY(20px) scale(0.97); opacity: 0; }
+            to { transform: none; opacity: 1; }
+        }
+    
+        /* Tăng tương phản tiêu đề trên nền rừng */
+        header h1 {
+            color: #ffffff !important;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+        }
+
+        /* Giảm độ tối của lớp phủ: nội dung phía sau vẫn đọc được */
+        .modal-overlay {
+            background: rgba(0, 0, 0, 0.38) !important;
+        }
+        .modal-overlay.open {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .modal {
+            position: relative;
+            margin: auto;
+            background: #ffffff;
+            color: #333333;
+            border-radius: 24px !important;
+            overflow: hidden !important;
+            box-shadow: 0 18px 55px rgba(0, 0, 0, 0.22);
+        }
+
+        /* Ảnh đầu popup cũng bo theo hai góc ngoài phía trên */
+        .modal-photo {
+            border-radius: 24px 24px 0 0 !important;
+            overflow: hidden !important;
+        }
+
+        @media (max-width: 768px) {
+            .modal {
+                border-radius: 20px !important;
+            }
+            .modal-photo {
+                border-radius: 20px 20px 0 0 !important;
+            }
+        }
+
+    
+
+        /* Ảnh trong popup phủ kín toàn bộ khung, không có viền hoặc nền mờ. */
+        .modal-photo {
+            flex: 0 0 240px;
+            width: 100%;
+            height: 240px;
+            max-height: 240px;
+            min-height: 0;
+            padding: 0;
+            margin: 0;
+            background: transparent;
+            display: flex;
+            align-items: stretch;
+            justify-content: stretch;
+            overflow: hidden;
+        }
+        .modal-photo img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            object-fit: cover;
+            object-position: center;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            border-radius: 0;
+        }
+        @media (max-width: 768px) {
+            .modal-photo {
+                flex-basis: 240px;
+                height: 240px;
+                max-height: 240px;
+                padding: 0;
+            }
+            .modal-photo img {
+                width: 100%;
+                height: 100%;
+                max-width: none;
+                max-height: none;
+            }
+        }
+
+
+        /* Căn lề nội dung popup: tránh chữ và các thẻ thông tin sát mép */
+        .modal-body {
+            box-sizing: border-box;
+            padding: 24px 28px !important;
+        }
+
+        .modal-body .desc {
+            margin: 16px 0 18px !important;
+        }
+
+        .info-list {
+            gap: 12px !important;
+        }
+
+        .info-item {
+            padding: 12px 16px !important;
+        }
+
+        .fun-fact {
+            margin-top: 16px !important;
+            padding: 12px 16px !important;
+        }
+
+        @media (max-width: 768px) {
+            .modal-body {
+                padding: 16px !important;
+            }
+
+            .info-item,
+            .fun-fact {
+                padding: 11px 14px !important;
+            }
+        }
+
+
+        /* Khôi phục bố cục cuộn trong popup: ảnh cố định, phần thông tin cuộn riêng */
+        .modal {
+            display: flex !important;
+            flex-direction: column !important;
+            overflow: hidden !important;
+            min-height: 0;
+        }
+
+        .modal-photo {
+            flex: 0 0 240px !important;
+            height: 240px !important;
+            min-height: 240px !important;
+            max-height: 240px !important;
+            width: 100%;
+        }
+
+        .modal-photo img {
+            width: 100% !important;
+            height: 100% !important;
+            max-width: none !important;
+            max-height: none !important;
+            object-fit: cover !important;
+        }
+
+        .modal-body {
+            display: block;
+            flex: 1 1 0 !important;
+            min-height: 0 !important;
+            overflow-x: hidden !important;
+            overflow-y: auto !important;
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior: contain;
+        }
+
+        @media (max-width: 768px) {
+            .modal {
+                height: 88vh !important;
+                max-height: 88vh !important;
+            }
+
+            .modal-photo {
+                flex: 0 0 220px !important;
+                height: 220px !important;
+                min-height: 220px !important;
+                max-height: 220px !important;
+            }
+        }
+
+
+/* ===== Trò chơi nhận diện động vật ===== */
+.quiz-section {
+    margin: 1.5rem 0 0;
+    padding: 1.5rem;
+    border: 1px solid #d8dfc9;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #fffaf0, #f4f8ed);
+    box-shadow: 0 4px 14px rgba(27, 67, 50, .07);
+    scroll-margin-top: 80px;
+}
+.quiz-section h2 { color: var(--dark); margin-bottom: .35rem; }
+.quiz-lead { margin-bottom: 1rem; color: #526451; }
+.quiz-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1.25fr);
+    gap: 1.25rem;
+    align-items: start;
+}
+.quiz-visual {
+    position: relative;
+    min-height: 230px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #e6eee1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quiz-visual img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+.quiz-image-caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: .55rem;
+    color: white;
+    text-align: center;
+    font-size: .85rem;
+    background: rgba(0,0,0,.58);
+}
+.quiz-question-panel { min-width: 0; }
+.quiz-question-panel h3 { color: var(--dark); margin-bottom: .7rem; }
+.quiz-options { display: grid; gap: .45rem; }
+.quiz-option {
+    width: 100%;
+    padding: .62rem .8rem;
+    border: 1px solid #cbd5c1;
+    border-radius: 9px;
+    background: rgba(255,255,255,.72);
+    color: #344438;
+    text-align: left;
+    cursor: pointer;
+    transition: background .18s, border-color .18s, color .18s;
+}
+.quiz-option:hover:not(:disabled) { background: #edf5e9; border-color: #8eae83; }
+.quiz-option.selected { background: #e2efdc; border-color: var(--primary); }
+.quiz-option.correct { background: #e2f3e3; border-color: #39834b; color: #205b2d; }
+.quiz-option.wrong { background: #ffebeb; border-color: #d76a6a; color: #9b2929; }
+.quiz-option:disabled { cursor: default; opacity: 1; }
+.quiz-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: .8rem;
+    margin-top: .9rem;
+    color: #425443;
+    font-size: .9rem;
+}
+.quiz-progress {
+    height: 8px;
+    margin-top: .45rem;
+    overflow: hidden;
+    border-radius: 99px;
+    background: #dce6d8;
+}
+.quiz-progress-bar {
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #8dbb69, #2c6a3d);
+    transition: width .25s ease;
+}
+.quiz-feedback {
+    min-height: 1.5rem;
+    margin-top: .65rem;
+    font-weight: 700;
+    font-size: .92rem;
+}
+.quiz-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: .7rem;
+    margin-top: .6rem;
+}
+.quiz-btn {
+    border: 0;
+    border-radius: 999px;
+    padding: .65rem 1.15rem;
+    color: white;
+    background: var(--primary);
+    font-weight: 700;
+    cursor: pointer;
+}
+.quiz-btn:hover:not(:disabled) { background: var(--dark); }
+.quiz-btn:disabled { opacity: .4; cursor: not-allowed; }
+.quiz-btn.secondary { background: #849b82; }
+.quiz-result {
+    display: none;
+    padding: 1.2rem;
+    border-radius: 12px;
+    background: rgba(255,255,255,.8);
+    text-align: center;
+}
+.quiz-result.show { display: block; }
+.quiz-result h3 { color: var(--dark); font-size: 1.35rem; margin-bottom: .4rem; }
+.quiz-result-score { color: var(--primary); font-size: 1.7rem; font-weight: 800; margin: .4rem 0; }
+@media (max-width: 700px) {
+    .quiz-section { padding: 1rem; }
+    .quiz-layout { grid-template-columns: 1fr; }
+    .quiz-visual, .quiz-visual img { min-height: 190px; height: 190px; }
+}
+
+
+        /* Đặc điểm nhận dạng trong popup */
+        .recognition-features {
+            margin-top: 1rem;
+            padding: .9rem 1rem;
+            border: 1px solid #d8e7d3;
+            border-left: 4px solid var(--primary);
+            border-radius: 9px;
+            background: #f4f9f1;
+        }
+        .recognition-features h3 {
+            color: var(--dark);
+            font-size: 1rem;
+            margin-bottom: .55rem;
+        }
+        .recognition-features ul {
+            padding-left: 1.2rem;
+            color: #405344;
+        }
+        .recognition-features li {
+            margin: .3rem 0;
+            line-height: 1.5;
+        }
+
+
+        /* Làm mềm các khung thông tin trong popup */
+        .info-item {
+            border: 1px solid #e0eadc !important;
+            border-left: 4px solid #9cbd79 !important;
+            border-radius: 15px !important;
+            background: linear-gradient(145deg, #f7fbf5, #eef6ec) !important;
+            box-shadow: 0 3px 10px rgba(36, 75, 43, .045);
+            padding: 13px 16px !important;
+        }
+
+        .fun-fact {
+            border: 1px solid #f0dfb9 !important;
+            border-left: 4px solid #e5a044 !important;
+            border-radius: 15px !important;
+            background: linear-gradient(145deg, #fffaf0, #fff5df) !important;
+            box-shadow: 0 3px 10px rgba(120, 91, 35, .045);
+            padding: 13px 16px !important;
+        }
+
+        .recognition-features {
+            border: 1px solid #dce9d7 !important;
+            border-left: 4px solid #47794a !important;
+            border-radius: 16px !important;
+            background: linear-gradient(145deg, #f8fcf6, #eff7ec) !important;
+            box-shadow: 0 4px 12px rgba(36, 75, 43, .055);
+            padding: 14px 17px !important;
+        }
+
+        .info-item,
+        .fun-fact,
+        .recognition-features {
+            transition: border-radius .2s ease, box-shadow .2s ease;
+        }
+
+        @media (max-width: 768px) {
+            .info-item,
+            .fun-fact,
+            .recognition-features {
+                border-radius: 13px !important;
+            }
+        }
+
+
+        /* Phiên bản khung mềm hơn: bỏ cạnh nhấn dày, bo góc rõ rệt */
+        .modal-body .info-item,
+        .modal-body .fun-fact,
+        .modal-body .recognition-features {
+            border: 1px solid transparent !important;
+            border-left: 1px solid transparent !important;
+            border-radius: 20px !important;
+            box-shadow: 0 5px 16px rgba(34, 68, 39, .07) !important;
+            padding: 15px 18px !important;
+        }
+
+        .modal-body .info-item {
+            border-color: #dce9d8 !important;
+            background: linear-gradient(135deg, #f8fcf6 0%, #edf6eb 100%) !important;
+        }
+
+        .modal-body .fun-fact {
+            border-color: #f0dfb9 !important;
+            background: linear-gradient(135deg, #fffaf0 0%, #fff2d9 100%) !important;
+        }
+
+        .modal-body .recognition-features {
+            border-color: #d5e5d0 !important;
+            background: linear-gradient(135deg, #f8fcf6 0%, #eaf4e7 100%) !important;
+        }
+
+        .modal-body .info-item b {
+            margin-bottom: .35rem;
+        }
+
+        @media (max-width: 768px) {
+            .modal-body .info-item,
+            .modal-body .fun-fact,
+            .modal-body .recognition-features {
+                border-radius: 16px !important;
+                padding: 13px 15px !important;
+            }
+        }
+
+
+        /* Khôi phục viền xanh nhấn bên trái các ô thông tin */
+        .modal-body .info-item {
+            border-left: 4px solid #9cbd79 !important;
+        }
+
+        /* Giữ màu nhấn riêng cho các khung nội dung khác */
+        .modal-body .fun-fact {
+            border-left: 4px solid #e5a044 !important;
+        }
+
+        .modal-body .recognition-features {
+            border-left: 4px solid #47794a !important;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌿 CHUNG TAY BẢO VỆ ĐỘNG VẬT QUÝ HIẾM</h1>
+        <a class="hero-cta" href="#danhsach">Khám phá ngay ↓</a>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#gioithieu">Giới Thiệu</a></li>
+            <li><a href="#danhsach">Động Vật</a></li>
+            <li><a href="#trochoi">Trò Chơi 🎮</a></li>
+            <li><a href="#baove">Bảo Vệ</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section id="gioithieu" class="intro">
+            <h2>🌍 Tại sao cần bảo vệ động vật quý hiếm?</h2>
+            <p>Động vật quý hiếm là những loài có số lượng cá thể ít hoặc đang suy giảm, có nguy cơ biến mất nếu không được bảo vệ kịp thời. Mỗi loài đều giữ một vai trò nhất định trong tự nhiên; sự biến mất của chúng có thể làm xáo trộn chuỗi thức ăn và gây mất cân bằng hệ sinh thái.</p>
+            <p><strong>Những nguyên nhân chính:</strong> Mất môi trường sống, săn bắt và buôn bán trái phép, biến đổi khí hậu và ô nhiễm môi trường.</p>
+
+            <div class="intro-insights">
+                <article class="insight-card">
+                    <span class="insight-icon">🌿</span>
+                    <h3>Cân bằng sinh thái</h3>
+                    <p>Mỗi loài là một mắt xích quan trọng trong chuỗi thức ăn và góp phần duy trì sự ổn định của hệ sinh thái tự nhiên.</p>
+                </article>
+                <article class="insight-card">
+                    <span class="insight-icon">📉</span>
+                    <h3>Thực trạng đáng báo động</h3>
+                    <p>Nhiều loài đang suy giảm nghiêm trọng do mất rừng, môi trường sống bị chia cắt và nạn săn bắt trái phép.</p>
+                </article>
+                <article class="insight-card">
+                    <span class="insight-icon">🤝</span>
+                    <h3>Hành động thiết thực</h3>
+                    <p>Nâng cao nhận thức cộng đồng, không tiêu thụ sản phẩm từ động vật hoang dã và chung tay bảo vệ thiên nhiên.</p>
+                </article>
+            </div>
+
+            <div class="status-guide">
+                <h3>📊 Tìm hiểu mức độ bảo tồn (Sách Đỏ)</h3>
+                <div class="status-guide-grid">
+                    <div class="status-guide-item">
+                        <span class="status-dot critical"></span>
+                        <div><strong>Cực kỳ nguy cấp (CR)</strong><br>Nguy cơ tuyệt chủng trong tự nhiên cực kỳ cao.</div>
+                    </div>
+                    <div class="status-guide-item">
+                        <span class="status-dot endangered"></span>
+                        <div><strong>Nguy cấp (EN)</strong><br>Đối mặt nguy cơ tuyệt chủng rất cao.</div>
+                    </div>
+                    <div class="status-guide-item">
+                        <span class="status-dot vulnerable"></span>
+                        <div><strong>Sắp nguy cấp (VU)</strong><br>Có nguy cơ cao bị đe dọa nếu các áp lực tiếp diễn.</div>
+                    </div>
+                    <div class="status-guide-item">
+                        <span class="status-dot near-threatened"></span>
+                        <div><strong>Sắp bị đe dọa (NT)</strong><br>Chưa thuộc nhóm bị đe dọa, nhưng cần được theo dõi.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <h2 id="danhsach" style="text-align: center; color: var(--dark); margin-top: 1.25rem; margin-bottom: 2rem;">🐾 Các Loài Động Vật Quý Hiếm Nổi Bật</h2>
+        <p class="hint">👆 Nhấn vào từng loài để xem hình ảnh và thông tin chi tiết</p>
+
+        <div class="animals-grid" id="animalsGrid"></div>
+
+
+        <section id="trochoi" class="quiz-section">
+            <h2>🎮 THỬ TÀI NHẬN DIỆN ĐỘNG VẬT</h2>
+            <p class="quiz-lead">Nhận diện động vật qua hình ảnh và đặc điểm nổi bật để thử thách kiến thức của bạn!</p>
+
+            <div id="quizPlayArea">
+                <div class="quiz-layout">
+                    <div>
+                        <div class="quiz-visual" id="quizVisual">
+                            <span class="animal-fallback">Đang tải hình ảnh...</span>
+                            <div class="quiz-image-caption">Hình ảnh câu hỏi</div>
+                        </div>
+                        <div class="quiz-meta">
+                            <span id="quizQuestionCount">Câu hỏi 1/5</span>
+                            <span id="quizScore">Điểm: 0/5</span>
+                        </div>
+                        <div class="quiz-progress" role="progressbar" aria-label="Tiến trình trò chơi" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="quizProgress">
+                            <div class="quiz-progress-bar" id="quizProgressBar"></div>
+                        </div>
+                    </div>
+
+                    <div class="quiz-question-panel">
+                        <h3>Đây là loài động vật nào?</h3>
+                        <div class="quiz-options" id="quizOptions"></div>
+                        <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+                        <div class="quiz-actions">
+                            <button class="quiz-btn secondary" id="quizCheck" type="button" disabled>Kiểm tra</button>
+                            <button class="quiz-btn" id="quizNext" type="button" disabled>Tiếp theo</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quiz-result" id="quizResult" aria-live="polite">
+                <h3>🌿 Hoàn thành thử thách!</h3>
+                <p>Bạn đã hoàn thành 5 câu hỏi nhận diện động vật.</p>
+                <div class="quiz-result-score" id="quizFinalScore">0/5</div>
+                <p id="quizResultMessage"></p>
+                <button class="quiz-btn" id="quizRestart" type="button">Chơi lại</button>
+            </div>
+        </section>
+
+        <section id="baove" class="conservation">
+            <h2>💚 Cùng hành động bảo vệ động vật quý hiếm</h2>
+            <p class="conservation-lead">Chọn những hành động bạn sẵn sàng thực hiện. Mỗi lựa chọn nhỏ đều góp phần bảo vệ thiên nhiên.</p>
+
+            <div class="conservation-layout">
+                <div class="pledge-panel">
+                    <h3>🌱 Bảng cam kết xanh</h3>
+                    <div class="pledge-list" id="pledgeList">
+                        <label class="pledge-item">
+                            <input type="checkbox" value="wildlife">
+                            <span>Không mua, bán hoặc sử dụng sản phẩm từ động vật hoang dã.</span>
+                        </label>
+                        <label class="pledge-item">
+                            <input type="checkbox" value="forest">
+                            <span>Trồng cây xanh và góp phần bảo vệ môi trường sống tự nhiên.</span>
+                        </label>
+                        <label class="pledge-item">
+                            <input type="checkbox" value="share">
+                            <span>Chia sẻ kiến thức để nâng cao nhận thức cộng đồng.</span>
+                        </label>
+                        <label class="pledge-item">
+                            <input type="checkbox" value="report">
+                            <span>Không tiếp tay cho săn bắt, nuôi nhốt và buôn bán động vật hoang dã trái phép.</span>
+                        </label>
+                        <label class="pledge-item">
+                            <input type="checkbox" value="support">
+                            <span>Ủng hộ các hoạt động và tổ chức bảo tồn thiên nhiên uy tín.</span>
+                        </label>
+                    </div>
+
+                    <div class="pledge-progress-head">
+                        <span>Tiến trình cam kết</span>
+                        <span id="pledgeCount">0/5</span>
+                    </div>
+                    <div class="pledge-progress" id="pledgeProgress" role="progressbar"
+                         aria-label="Tiến trình cam kết" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+                        <div class="pledge-progress-bar" id="pledgeProgressBar"></div>
+                    </div>
+
+                    <div class="pledge-actions">
+                        <button class="pledge-button" id="pledgeConfirm" type="button" disabled>
+                            ✋ Tôi cam kết hành động
+                        </button>
+                        <button class="pledge-reset" id="pledgeReset" type="button">Đặt lại</button>
+                    </div>
+
+                    <div class="pledge-result" id="pledgeResult" role="status" aria-live="polite">
+                        <strong>🌿 Cảm ơn bạn đã trở thành Người bảo vệ thiên nhiên!</strong>
+                        <span id="pledgeResultText"></span>
+                    </div>
+                </div>
+
+                <aside class="hotline-panel">
+                    <h3>📞 Phát hiện buôn bán động vật hoang dã?</h3>
+                    <p>Nếu phát hiện dấu hiệu săn bắt hoặc buôn bán động vật hoang dã trái phép, hãy thông báo cho cơ quan chức năng hoặc tổ chức bảo tồn để được hướng dẫn.</p>
+                    <a class="hotline-number" href="tel:18001522">1800 1522</a>
+                    <p class="hotline-note">Đường dây nóng ENV tiếp nhận thông tin trong giờ làm việc: thứ Hai–thứ Sáu, 8:00–17:30 (giờ Việt Nam).</p>
+                    <button class="hotline-copy" id="copyHotline" type="button">Sao chép số điện thoại</button>
+                    <p class="hotline-copy-status" id="hotlineCopyStatus" aria-live="polite"></p>
+                </aside>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bảo Vệ Động Vật Quý Hiếm | Hãy cùng hành động vì một thế giới đa dạng sinh học</p>
+    </footer>
+
+    <!-- Cửa sổ chi tiết -->
+    <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mName">
+            <button class="modal-close" id="modalClose" aria-label="Đóng">&times;</button>
+            <div class="modal-photo" id="mPhoto"></div>
+            <div class="modal-body">
+                <h2 id="mName"></h2>
+                <p class="sci-name" id="mSci"></p>
+                <span class="status" id="mStatus"></span>
+                <p class="desc" id="mDesc"></p>
+                <div class="info-list" id="mInfo"></div>
+                <div class="fun-fact" id="mFact"></div>
+                <div class="recognition-features" id="mRecognition"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Dữ liệu các loài. Muốn thêm loài mới chỉ cần thêm một mục vào mảng này.
+        // wiki: tên bài trên Wikipedia tiếng Anh, dùng để tự lấy ảnh thật.
+        // image: (tuỳ chọn) đường dẫn ảnh của riêng bạn, ví dụ "images/tho-rung.jpg" - sẽ được ưu tiên hơn ảnh Wikipedia.
+        const animals = [
+            {
+                name: "Thỏ Rừng Việt Nam",
+                sci: "Nesolagus timminsi",
+                emoji: "🐰",
+                statusClass: "status-endangered",
+                status: "Nguy cấp (EN)",
+                wiki: "Annamite_striped_rabbit",
+                image: "1.png",
+                 pos: "center 65%",
+                short: "Loài thỏ đặc hữu của dãy Trường Sơn, phân bố tại Việt Nam và Lào; quần thể đang suy giảm.",
+                desc: "Thỏ vằn Trường Sơn (Nesolagus timminsi) có bộ lông nâu với các sọc sẫm đặc trưng. Loài sống kín đáo trong rừng ẩm dãy Trường Sơn thuộc Việt Nam và Lào; các mối đe dọa chính gồm săn bắt và suy giảm sinh cảnh.",
+                info: [
+                    ["📍 Phân bố", "Dãy Trường Sơn (Việt Nam và Lào)"],
+                    ["🌳 Môi trường sống", "Rừng thường xanh trên núi"],
+                    ["🚨 Mối đe dọa", "Bẫy săn bắt và mất rừng", true]
+                ],
+                fact: "IUCN xếp thỏ vằn Trường Sơn vào nhóm Nguy cấp (EN) trong đánh giá năm 2018, với xu hướng quần thể suy giảm."
+            },
+            {
+                name: "Voọc Mũi Hếch",
+                sci: "Rhinopithecus avunculus",
+                emoji: "🐒",
+                statusClass: "status-critical",
+                status: "Cực kỳ nguy cấp",
+                wiki: "Tonkin_snub-nosed_monkey",
+                image: "2.png",
+                short: "Một trong những loài linh trưởng quý hiếm nhất thế giới, chỉ có ở vùng núi phía Bắc Việt Nam.",
+                desc: "Voọc mũi hếch (voọc mũi hếch Bắc Bộ) có chiếc mũi hếch đặc trưng, lông lưng đen, bụng trắng và gương mặt hồng. Chúng sống thành bầy trên các tán rừng cao và ăn lá, chồi non, quả.",
+                info: [
+                    ["📍 Phân bố", "Một số khu rừng núi đá vôi tại khu vực Hà Giang cũ (nay thuộc tỉnh Tuyên Quang) và vùng lân cận."],
+                    ["🌳 Môi trường sống", "Rừng núi đá vôi"],
+                    ["🔢 Số lượng", "Chỉ còn vài trăm cá thể"],
+                    ["🚨 Mối đe dọa", "Săn bắt và mất rừng", true]
+                ],
+                fact: "Loài này từng được cho là đã tuyệt chủng, cho đến khi được phát hiện lại ở Tuyên Quang năm 1989."
+            },
+            {
+                name: "Tê Giác Java",
+                sci: "Rhinoceros sondaicus",
+                emoji: "🦏",
+                statusClass: "status-critical",
+                status: "Cực kỳ nguy cấp",
+                wiki: "Javan_rhinoceros",
+                image: "3.png",
+                short: "Một trong những loài có nguy cơ tuyệt chủng cao nhất, chỉ còn lại khoảng vài chục cá thể trên thế giới.",
+                desc: "Tê giác Java là loài tê giác một sừng, da có nếp gấp giống như áo giáp. Hiện nay chúng chỉ còn sống tự nhiên ở Vườn quốc gia Ujung Kulon, Indonesia.",
+                info: [
+                    ["📍 Phân bố", "Vườn quốc gia Ujung Kulon (Indonesia)"],
+                    ["🌳 Môi trường sống", "Rừng mưa nhiệt đới đất thấp"],
+                    ["🔢 Số lượng", "Chỉ khoảng vài chục đến dưới 100 cá thể"],
+                    ["🚨 Mối đe dọa", "Săn trộm lấy sừng, thiên tai, bệnh dịch", true]
+                ],
+                fact: "Cá thể tê giác Java cuối cùng ở Việt Nam (Vườn quốc gia Cát Tiên) bị săn trộm vào năm 2010."
+            },
+            {
+                name: "Gấu Trúc Lớn",
+                sci: "Ailuropoda melanoleuca",
+                emoji: "🐼",
+                statusClass: "status-vulnerable",
+                status: "Sắp nguy cấp (VU)",
+                wiki: "Giant_panda",
+                image: "4.png",
+                short: "Biểu tượng của chương trình bảo vệ động vật thế giới. Chủ yếu sống ở các khu rừng tre ở Trung Quốc.",
+                desc: "Gấu trúc lớn là loài gấu có bộ lông trắng đen đặc trưng. Dù thuộc bộ ăn thịt, chúng ăn gần như hoàn toàn là tre, mỗi ngày có thể ăn hàng chục ký tre.",
+                info: [
+                    ["📍 Phân bố", "Tứ Xuyên, Thiểm Tây, Cam Túc (Trung Quốc)"],
+                    ["🌳 Môi trường sống", "Rừng tre trên núi cao"],
+                    ["🔢 Số lượng", "Khoảng gần 2.000 cá thể ngoài tự nhiên"],
+                    ["🚨 Mối đe dọa", "Chia cắt, thu hẹp rừng tre", true]
+                ],
+                fact: "Năm 2016, IUCN chuyển gấu trúc lớn từ Nguy cấp (EN) xuống Sắp nguy cấp (VU) nhờ những nỗ lực bảo tồn; loài vẫn cần được bảo vệ trước nguy cơ mất và chia cắt sinh cảnh."
+            },
+            {
+                name: "Hổ Đông Dương",
+                sci: "Panthera tigris corbetti",
+                emoji: "🐅",
+                statusClass: "status-endangered",
+                status: "Nguy cấp",
+                wiki: "Indochinese_tiger",
+                image: "5.png",
+                short: "Số lượng giảm mạnh do bị săn bắt trộm và mất môi trường sống. Việt Nam chỉ còn rất ít cá thể trong tự nhiên.",
+                desc: "Hổ Đông Dương nhỏ hơn hổ Bengal một chút, có sọc đen hẹp và đậm hơn. Chúng từng phân bố rộng khắp Đông Nam Á, nhưng hiện chỉ còn ở một số khu rừng rải rác.",
+                info: [
+                    ["📍 Phân bố", "Thái Lan, Myanmar, Lào, Campuchia và Việt Nam"],
+                    ["🌳 Môi trường sống", "Rừng rậm, rừng thường xanh"],
+                    ["🔢 Số lượng", "Chỉ còn vài trăm cá thể trên toàn thế giới"],
+                    ["🚨 Mối đe dọa", "Săn trộm, buôn bán hổ, mất con mồi và rừng", true]
+                ],
+                fact: "Ở Việt Nam, hổ ngoài tự nhiên được xem là gần như đã biến mất, các cá thể còn lại rất khó ghi nhận."
+            },
+            {
+                name: "Rùa Núi Vàng",
+                sci: "Indotestudo elongata",
+                emoji: "🐢",
+                statusClass: "status-critical",
+                status: "Cực kỳ nguy cấp",
+                wiki: "Elongated_tortoise",
+                image: "6.png",
+                short: "Loài rùa cạn phân bố tại Việt Nam và nhiều nước châu Á; đang bị đe dọa nghiêm trọng do săn bắt và mất sinh cảnh.",
+                desc: "Rùa núi vàng (Indotestudo elongata), còn gọi là rùa đầu vàng, là một loài rùa cạn sống trong rừng và sinh cảnh cây bụi. Loài sinh sản chậm, chịu áp lực lớn từ săn bắt, buôn bán và suy giảm môi trường sống.",
+                info: [
+                    ["📍 Phân bố", "Việt Nam, Lào, Campuchia, Thái Lan và một số nước Nam Á"],
+                    ["🌳 Môi trường sống", "Rừng thường xanh, rừng thứ sinh và vùng cây bụi"],
+                    ["🚨 Mối đe dọa", "Bị bắt buôn bán làm thực phẩm, thuốc, vật nuôi; mất rừng", true]
+                ],
+                fact: "Rùa núi vàng được IUCN đánh giá ở mức Cực kỳ nguy cấp (CR) trong lần đánh giá công bố năm 2019."
+            },
+            {
+                name: "Sao La",
+                sci: "Pseudoryx nghetinhensis",
+                emoji: "🦌",
+                statusClass: "status-critical",
+                status: "Cực kỳ nguy cấp",
+                wiki: "Saola",
+                image: "7.png",
+                short: "Loài thú móng guốc cực kỳ quý hiếm được phát hiện tại Vườn quốc gia Vũ Quang (Hà Tĩnh) năm 1992.",
+                desc: "Sao la là một trong những loài thú quý hiếm nhất thế giới. Chúng có cặp sừng dài, thẳng nhọn và những đốm trắng đặc trưng trên khuôn mặt. Sao la sống rất kín đáo sâu trong các khu rừng rậm.",
+                info: [
+                    ["📍 Phân bố", "Dãy Trường Sơn (Việt Nam và Lào)"],
+                    ["🌳 Môi trường sống", "Rừng rậm thường xanh ẩm ướt vùng núi"],
+                    ["🚨 Mối đe dọa", "Bẫy dây, săn bắt trái phép và mất sinh cảnh rừng", true]
+                ],
+                fact: "Sao la được truyền thông quốc tế mệnh danh là “Kỳ lân châu Á” vì cực kỳ hiếm gặp và gần như không thể nuôi nhốt thành công."
+            },
+            {
+                name: "Voọc Chà Vá Chân Nâu",
+                sci: "Pygathrix nemaeus",
+                emoji: "🐒",
+                statusClass: "status-critical",
+                status: "Cực kỳ nguy cấp",
+                wiki: "Red-shanked_douc",
+                image: "8.png",
+                short: "Loài linh trưởng đặc hữu của Đông Dương, nổi bật với bộ lông phối nhiều màu và khuôn mặt vàng cam.",
+                desc: "Voọc chà vá chân nâu là loài linh trưởng đặc hữu của vùng Đông Dương, nổi bật với bộ lông phối 5 màu rực rỡ cùng khuôn mặt vàng cam ấn tượng. Chúng sống theo bầy đàn trên các tán cây cao và chủ yếu ăn lá non, hoa quả rừng.",
+                info: [
+                    ["📍 Phân bố", "Miền Trung Việt Nam (đặc biệt là bán đảo Sơn Trà, Đà Nẵng), Lào và Campuchia"],
+                    ["🌳 Môi trường sống", "Rừng nguyên sinh và rừng lá rộng thường xanh"],
+                    ["🚨 Mối đe dọa", "Săn bắt trái phép và thu hẹp diện tích rừng tự nhiên", true]
+                ],
+                fact: "Với vẻ ngoài nổi bật, loài linh trưởng này được các nhà động vật học ưu ái gọi là “Nữ hoàng của các loài linh trưởng”."
+            },
+            {
+                name: "Bò Tót Đông Dương",
+                sci: "Bos gaurus laosiensis",
+                emoji: "🐂",
+                statusClass: "status-vulnerable",
+                status: "Sắp nguy cấp",
+                wiki: "Gaur",
+                image: "9.png",
+                short: "Loài bò rừng có thân hình vạm vỡ, thường sống ở rừng thưa, trảng cỏ và rừng lá rộng.",
+                desc: "Bò tót Đông Dương sở hữu thân hình vạm vỡ, bộ lông đen bóng cùng bốn chân màu trắng như đi tất. Dù có kích thước lớn và sức mạnh vượt trội, chúng khá nhút nhát, thường di chuyển theo đàn nhỏ để kiếm ăn vào sáng sớm hoặc chiều tối.",
+                info: [
+                    ["📍 Phân bố", "Việt Nam, Lào, Campuchia, Thái Lan và Myanmar"],
+                    ["🌳 Môi trường sống", "Rừng thưa, trảng cỏ và rừng lá rộng"],
+                    ["🚨 Mối đe dọa", "Săn bắn lấy sừng, thịt và chia cắt môi trường sống", true]
+                ],
+                fact: "Đây là loài bò rừng hoang dã lớn nhất thế giới; con đực trưởng thành có thể nặng tới hơn 1 tấn và cao gần 2 mét tính đến vai."
+            }
+        ];
+
+        const grid = document.getElementById("animalsGrid");
+        const overlay = document.getElementById("modalOverlay");
+        const mPhoto = document.getElementById("mPhoto");
+        const photoCache = Object.create(null);
+        let lastFocused = null;
+
+        // Tạo các thẻ động vật
+        animals.forEach((a, i) => {
+            const card = document.createElement("div");
+            card.className = "animal-card";
+            card.tabIndex = 0;
+            card.setAttribute("role", "button");
+            card.setAttribute("aria-label", "Xem chi tiết " + a.name);
+            card.innerHTML =
+                '<div class="animal-img"><span class="animal-fallback">Đang tải ảnh...</span></div>' +
+                '<div class="animal-content">' +
+                    '<h3>' + a.name + '</h3>' +
+                    '<span class="status ' + a.statusClass + '">' + a.status + '</span>' +
+                    '<p>' + a.short + '</p>' +
+                    '<span class="more">Xem chi tiết →</span>' +
+                '</div>';
+            const photoBox = card.querySelector(".animal-img");
+            const fallback = photoBox.querySelector(".animal-fallback");
+            card.addEventListener("click", () => openModal(i));
+            card.addEventListener("keydown", (e) => {
+                if (e.key === "Enter" || e.key === " ") {
+                    e.preventDefault();
+                    openModal(i);
+                }
+            });
+            grid.appendChild(card);
+
+            // Dùng cùng ảnh thật của cửa sổ chi tiết cho thẻ bên ngoài.
+            getPhoto(a).then((url) => {
+                if (!url) {
+                    fallback.textContent = "Chưa tải được ảnh";
+                    return;
+                }
+                const img = new Image();
+                img.alt = a.name;
+                img.decoding = "async";
+                img.onload = () => {
+                    fallback.remove();
+                    photoBox.appendChild(img);
+                };
+                img.onerror = async () => {
+                    try {
+                        const retry = await fetch(
+                            "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages&piprop=thumbnail&pithumbsize=640&titles=" +
+                            encodeURIComponent(a.wiki) + "&origin=*"
+                        );
+                        if (!retry.ok) throw new Error("Không tải được ảnh dự phòng");
+                        const data = await retry.json();
+                        const pages = data.query && data.query.pages;
+                        const page = pages && Object.values(pages)[0];
+                        const backupUrl = page && page.thumbnail && page.thumbnail.source;
+                        if (backupUrl && backupUrl !== img.src) {
+                            img.onerror = () => {
+                                fallback.textContent = "Chưa tải được ảnh";
+                            };
+                            img.src = backupUrl;
+                            return;
+                        }
+                    } catch (error) {
+                        // Hiển thị thông báo bên dưới.
+                    }
+                    fallback.textContent = "Chưa tải được ảnh";
+                };
+                img.src = url;
+            }).catch(() => {
+                fallback.textContent = "Chưa tải được ảnh";
+            });
+        });
+
+        // Cache Promise để thẻ và modal dùng chung một lần tải ảnh.
+        // Dùng thumbnail gốc của Wikimedia, không tự đổi kích thước URL.
+        // Nếu REST summary lỗi, chuyển sang Wikimedia Action API.
+        function getPhoto(a) {
+            if (a.image) return Promise.resolve(a.image);
+            if (photoCache[a.wiki]) return photoCache[a.wiki];
+
+            photoCache[a.wiki] = (async () => {
+                const title = encodeURIComponent(a.wiki);
+
+                try {
+                    const response = await fetch(
+                        "https://en.wikipedia.org/api/rest_v1/page/summary/" + title
+                    );
+                    if (response.ok) {
+                        const data = await response.json();
+                        const thumbnail = data.thumbnail && data.thumbnail.source;
+                        const original = data.originalimage && data.originalimage.source;
+                        if (thumbnail || original) return thumbnail || original;
+                    }
+                } catch (error) {
+                    // Thử endpoint dự phòng bên dưới.
+                }
+
+                try {
+                    const response = await fetch(
+                        "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=pageimages&piprop=thumbnail&pithumbsize=640&titles=" +
+                        title + "&origin=*"
+                    );
+                    if (!response.ok) throw new Error("Wikimedia API error");
+                    const data = await response.json();
+                    const pages = data.query && data.query.pages;
+                    if (pages) {
+                        const page = Object.values(pages)[0];
+                        if (page && page.thumbnail && page.thumbnail.source) {
+                            return page.thumbnail.source;
+                        }
+                    }
+                } catch (error) {
+                    // Để giao diện hiển thị trạng thái ảnh dự phòng.
+                }
+
+                return "";
+            })();
+
+            return photoCache[a.wiki];
+        }
+
+        async function openModal(i) {
+            const a = animals[i];
+            lastFocused = document.activeElement;
+
+            document.getElementById("mName").textContent = a.name;
+            document.getElementById("mSci").textContent = a.sci;
+            const st = document.getElementById("mStatus");
+            st.textContent = a.status;
+            st.className = "status " + a.statusClass;
+            document.getElementById("mDesc").textContent = a.desc;
+
+            const info = document.getElementById("mInfo");
+            info.innerHTML = "";
+            a.info.forEach(([label, value, wide]) => {
+                const div = document.createElement("div");
+                div.className = "info-item" + (wide ? " wide" : "");
+                const b = document.createElement("b");
+                b.textContent = label;
+                div.appendChild(b);
+                div.appendChild(document.createTextNode(value));
+                info.appendChild(div);
+            });
+
+            document.getElementById("mFact").innerHTML = "💡 <strong>Bạn có biết?</strong> ";
+            document.getElementById("mFact").appendChild(document.createTextNode(a.fact));
+
+            // Đặc điểm nhận dạng của từng loài.
+            const recognitionFeatures = {
+                "Thỏ Rừng Việt Nam": [
+                    "Thân nhỏ, dài khoảng 35–40 cm, tai ngắn hơn nhiều loài thỏ khác.",
+                    "Lông nâu vàng xám, có các sọc đen sẫm chạy dọc mặt, lưng và hai bên sườn.",
+                    "Vùng mông và đuôi có màu hung đỏ nổi bật."
+                ],
+                "Voọc Mũi Hếch": [
+                    "Mũi hếch ngược lên, gần như không có sống mũi.",
+                    "Quanh mắt có vòng da màu xanh nhạt, môi dày màu hồng.",
+                    "Lưng và mặt ngoài tứ chi màu đen, bụng và mặt trong tứ chi màu trắng kem.",
+                    "Đuôi rất dài, có thể dài hơn cả thân."
+                ],
+                "Tê Giác Java": [
+                    "Chỉ có một sừng ngắn, thường dưới 25 cm. Con cái thường không có sừng hoặc chỉ có một gò nhỏ.",
+                    "Da xám, có nếp gấp lớn ở vai và hông như những tấm giáp. Nếp gấp ở cổ tạo thành hình “yên ngựa”.",
+                    "Bề mặt da có vân nổi dạng vảy khảm.",
+                    "Môi trên nhọn, có thể cầm nắm lá cây."
+                ],
+                "Gấu Trúc Lớn": [
+                    "Lông trắng, với tai, quầng mắt, bốn chân và dải ngang vai màu đen.",
+                    "Đầu tròn to nhờ cơ hàm rất khỏe để nhai tre.",
+                    "Có “ngón cái giả”, là một xương cổ tay phát triển, giúp cầm nắm thân tre."
+                ],
+                "Hổ Đông Dương": [
+                    "Nhỏ hơn hổ Bengal. Con đực thường nặng khoảng 150–195 kg.",
+                    "Nền lông vàng cam đậm, sọc đen hẹp, ngắn và dày.",
+                    "Mảng lông trắng quanh mắt, má và bụng, có đốm trắng sau tai.",
+                    "Hoa văn sọc của mỗi cá thể là duy nhất, giống như vân tay."
+                ],
+                "Rùa Núi Vàng": [
+                    "Mai dài khoảng 30 cm, thuôn dài và khá phẳng ở đỉnh.",
+                    "Mai màu vàng đến nâu nhạt, thường có vệt đen ở giữa các tấm vảy.",
+                    "Đầu màu vàng nhạt. Vào mùa sinh sản, vùng quanh mũi và mắt chuyển sang ửng hồng."
+                ],
+                "Sao La": [
+                    "Cả con đực và con cái đều có cặp sừng gần như song song, thẳng, hơi chếch về sau, dài khoảng 35–50 cm.",
+                    "Lông nâu sẫm, trên mặt có các đốm và vệt trắng ở lông mày, má và mõm.",
+                    "Có tuyến mùi rất lớn ở hai bên mõm, dưới mắt.",
+                    "Cao vai khoảng 85 cm, nặng khoảng 80–100 kg."
+                ],
+                "Voọc Chà Vá Chân Nâu": [
+                    "Mặt màu vàng cam, viền lông trắng quanh má.",
+                    "Thân xám, vai và đùi đen.",
+                    "Cẳng chân màu nâu đỏ, trông như mang “tất”. Cẳng tay màu trắng, trông như đeo “găng”.",
+                    "Đuôi dài màu trắng."
+                ],
+                "Bò Tót Đông Dương": [
+                    "Thân rất lớn, có u gồ cao ở vai kéo dài ra giữa lưng.",
+                    "Lông đen bóng hoặc nâu sẫm. Bốn chân từ gối trở xuống màu trắng như “đi tất”.",
+                    "Trán có mảng lông xám nhạt hoặc vàng nhạt giữa hai sừng.",
+                    "Sừng cong lên như lưỡi liềm, gốc vàng và chóp đen."
+                ]
+            };
+
+            const recognitionBox = document.getElementById("mRecognition");
+            recognitionBox.replaceChildren();
+            const recognitionTitle = document.createElement("h3");
+            recognitionTitle.textContent = "🔎 Đặc điểm nhận dạng";
+            recognitionBox.appendChild(recognitionTitle);
+
+            const recognitionList = document.createElement("ul");
+            (recognitionFeatures[a.name] || ["Chưa có thông tin nhận dạng cho loài này."]).forEach(feature => {
+                const item = document.createElement("li");
+                item.textContent = feature;
+                recognitionList.appendChild(item);
+            });
+            recognitionBox.appendChild(recognitionList);
+
+            // Hiện ảnh thật; emoji chỉ làm ảnh dự phòng khi không tải được ảnh.
+            mPhoto.classList.remove("has-photo");
+            mPhoto.style.removeProperty("--photo-backdrop");
+            mPhoto.textContent = a.emoji;
+            overlay.classList.add("open");
+            overlay.setAttribute("aria-hidden", "false");
+            document.body.classList.add("no-scroll");
+            document.getElementById("modalClose").focus();
+
+            const url = await getPhoto(a);
+            if (url && overlay.classList.contains("open") &&
+                document.getElementById("mName").textContent === a.name) {
+                const img = new Image();
+                img.alt = a.name;
+                img.decoding = "async";
+                img.onload = () => {
+                    if (document.getElementById("mName").textContent === a.name) {
+                        mPhoto.replaceChildren(img);
+                    }
+                };
+                img.onerror = () => {
+                    if (document.getElementById("mName").textContent === a.name) {
+                        mPhoto.textContent = a.emoji;
+                    }
+                };
+                img.style.width = "100%";
+                img.style.height = "100%";
+                img.style.maxWidth = "none";
+                img.style.maxHeight = "none";
+                img.style.objectFit = "cover";
+                img.style.objectPosition = "center";
+                img.src = url;
+            }
+        }
+
+        function closeModal() {
+            overlay.classList.remove("open");
+            overlay.setAttribute("aria-hidden", "true");
+            document.body.classList.remove("no-scroll");
+            if (lastFocused) lastFocused.focus();
+        }
+
+        document.getElementById("modalClose").addEventListener("click", closeModal);
+        overlay.addEventListener("click", (e) => {
+            if (e.target === overlay) closeModal();
+        });
+        document.addEventListener("keydown", (e) => {
+            if (!overlay.classList.contains("open")) return;
+            if (e.key === "Escape") {
+                closeModal();
+                return;
+            }
+            if (e.key === "Tab") {
+                const focusable = Array.from(overlay.querySelectorAll(
+                    'button, a[href], input, [tabindex]:not([tabindex="-1"])'
+                )).filter(el => !el.disabled && el.offsetParent !== null);
+                if (!focusable.length) return;
+                const first = focusable[0];
+                const last = focusable[focusable.length - 1];
+                if (e.shiftKey && document.activeElement === first) {
+                    e.preventDefault();
+                    last.focus();
+                } else if (!e.shiftKey && document.activeElement === last) {
+                    e.preventDefault();
+                    first.focus();
+                }
+            }
+        });
+    
+        // ===== Tương tác bảng cam kết xanh =====
+        const pledgeList = document.getElementById("pledgeList");
+        const pledgeChecks = Array.from(pledgeList.querySelectorAll('input[type="checkbox"]'));
+        const pledgeCount = document.getElementById("pledgeCount");
+        const pledgeProgress = document.getElementById("pledgeProgress");
+        const pledgeProgressBar = document.getElementById("pledgeProgressBar");
+        const pledgeConfirm = document.getElementById("pledgeConfirm");
+        const pledgeReset = document.getElementById("pledgeReset");
+        const pledgeResult = document.getElementById("pledgeResult");
+        const pledgeResultText = document.getElementById("pledgeResultText");
+
+        function updatePledgeProgress() {
+            const checked = pledgeChecks.filter(item => item.checked).length;
+            pledgeCount.textContent = checked + "/" + pledgeChecks.length;
+            pledgeProgressBar.style.width = (checked / pledgeChecks.length * 100) + "%";
+            pledgeProgress.setAttribute("aria-valuenow", String(checked));
+            pledgeConfirm.disabled = checked === 0;
+
+            if (pledgeResult.classList.contains("show")) {
+                if (checked === 0) {
+                    pledgeResult.classList.remove("show");
+                } else {
+                    pledgeResultText.textContent =
+                        "Bạn đang chọn " + checked + "/" + pledgeChecks.length +
+                        " hành động. Hãy biến cam kết này thành việc làm thường ngày nhé!";
+                }
+            }
+        }
+
+        pledgeChecks.forEach(item => item.addEventListener("change", updatePledgeProgress));
+
+        pledgeConfirm.addEventListener("click", () => {
+            const selected = pledgeChecks.filter(item => item.checked).length;
+            if (!selected) return;
+
+            pledgeResultText.textContent =
+                "Bạn đã chọn " + selected + "/" + pledgeChecks.length + " hành động. Hãy biến cam kết này thành việc làm thường ngày nhé!";
+            pledgeResult.classList.add("show");
+
+            // Lưu lựa chọn trên trình duyệt hiện tại để người dùng không mất tiến trình khi tải lại trang.
+            try {
+                const values = pledgeChecks.filter(item => item.checked).map(item => item.value);
+                localStorage.setItem("wildlifePledgeChoices", JSON.stringify(values));
+                localStorage.setItem("wildlifePledgeConfirmed", "true");
+            } catch (err) {
+                // Trang vẫn hoạt động nếu trình duyệt chặn LocalStorage.
+            }
+        });
+
+        pledgeReset.addEventListener("click", () => {
+            pledgeChecks.forEach(item => { item.checked = false; });
+            pledgeResult.classList.remove("show");
+            try {
+                localStorage.removeItem("wildlifePledgeChoices");
+                localStorage.removeItem("wildlifePledgeConfirmed");
+            } catch (err) {}
+            updatePledgeProgress();
+        });
+
+        // Khôi phục lựa chọn đã lưu trên trình duyệt này.
+        try {
+            const savedChoices = JSON.parse(localStorage.getItem("wildlifePledgeChoices") || "[]");
+            pledgeChecks.forEach(item => { item.checked = savedChoices.includes(item.value); });
+            if (localStorage.getItem("wildlifePledgeConfirmed") === "true" && savedChoices.length) {
+                pledgeResultText.textContent =
+                    "Bạn đã lưu " + savedChoices.length + "/" + pledgeChecks.length + " hành động cam kết trên trình duyệt này.";
+                pledgeResult.classList.add("show");
+            }
+        } catch (err) {}
+        updatePledgeProgress();
+
+        // Sao chép số điện thoại đường dây nóng.
+        document.getElementById("copyHotline").addEventListener("click", async () => {
+            const status = document.getElementById("hotlineCopyStatus");
+            try {
+                await navigator.clipboard.writeText("1800 1522");
+                status.textContent = "Đã sao chép số điện thoại.";
+            } catch (err) {
+                status.textContent = "Không thể tự sao chép. Bạn có thể chọn và sao chép số 1800 1522.";
+            }
+        });
+
+
+        // ===== Trò chơi nhận diện động vật: 5 câu hỏi ngẫu nhiên từ 9 loài =====
+        (() => {
+            const quizVisual = document.getElementById("quizVisual");
+            if (!quizVisual) return;
+
+            const playArea = document.getElementById("quizPlayArea");
+            const optionsBox = document.getElementById("quizOptions");
+            const countLabel = document.getElementById("quizQuestionCount");
+            const scoreLabel = document.getElementById("quizScore");
+            const progress = document.getElementById("quizProgress");
+            const progressBar = document.getElementById("quizProgressBar");
+            const feedback = document.getElementById("quizFeedback");
+            const checkButton = document.getElementById("quizCheck");
+            const nextButton = document.getElementById("quizNext");
+            const resultBox = document.getElementById("quizResult");
+            const finalScore = document.getElementById("quizFinalScore");
+            const resultMessage = document.getElementById("quizResultMessage");
+            const restartButton = document.getElementById("quizRestart");
+
+            let questions = [];
+            let questionIndex = 0;
+            let score = 0;
+            let selectedAnimal = null;
+            let answered = false;
+
+            function shuffle(items) {
+                const result = [...items];
+                for (let i = result.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [result[i], result[j]] = [result[j], result[i]];
+                }
+                return result;
+            }
+
+            function startQuiz() {
+                questions = shuffle(animals).slice(0, 5);
+                questionIndex = 0;
+                score = 0;
+                selectedAnimal = null;
+                answered = false;
+                resultBox.classList.remove("show");
+                playArea.style.display = "block";
+                renderQuestion();
+            }
+
+            function renderQuestion() {
+                const animal = questions[questionIndex];
+                selectedAnimal = null;
+                answered = false;
+                countLabel.textContent = "Câu hỏi " + (questionIndex + 1) + "/5";
+                scoreLabel.textContent = "Điểm: " + score + "/5";
+                progressBar.style.width = (questionIndex / 5 * 100) + "%";
+                progress.setAttribute("aria-valuenow", String(questionIndex));
+                feedback.textContent = "";
+                checkButton.disabled = true;
+                nextButton.disabled = true;
+                nextButton.textContent = questionIndex === 4 ? "Xem kết quả" : "Tiếp theo";
+
+                quizVisual.replaceChildren();
+                const loading = document.createElement("span");
+                loading.className = "animal-fallback";
+                loading.textContent = "Đang tải hình ảnh...";
+                quizVisual.appendChild(loading);
+
+                getPhoto(animal).then(url => {
+                    if (questionIndex !== questions.indexOf(animal)) return;
+                    quizVisual.replaceChildren();
+                    if (url) {
+                        const img = new Image();
+                        img.alt = "Hình ảnh câu hỏi nhận diện động vật";
+                        img.onload = () => {
+                            if (questionIndex === questions.indexOf(animal)) {
+                                quizVisual.replaceChildren(img, caption);
+                            }
+                        };
+                        img.onerror = () => {
+                            loading.textContent = animal.emoji + " Không tải được ảnh";
+                            quizVisual.replaceChildren(loading, caption);
+                        };
+                        img.src = url;
+                    } else {
+                        loading.textContent = animal.emoji + " Chưa tải được ảnh";
+                        quizVisual.replaceChildren(loading, caption);
+                    }
+                    const caption = document.createElement("div");
+                    caption.className = "quiz-image-caption";
+                    caption.textContent = "Hình ảnh câu hỏi";
+                    if (url) {
+                        // Ảnh sẽ được thêm caption sau khi tải xong.
+                        const currentImage = quizVisual.querySelector("img");
+                        if (currentImage) quizVisual.appendChild(caption);
+                    } else {
+                        quizVisual.appendChild(caption);
+                    }
+                }).catch(() => {
+                    quizVisual.textContent = animal.emoji + " Chưa tải được ảnh";
+                });
+
+                const choices = shuffle([
+                    animal,
+                    ...shuffle(animals.filter(item => item !== animal)).slice(0, 3)
+                ]);
+                optionsBox.replaceChildren();
+
+                choices.forEach((choice, index) => {
+                    const button = document.createElement("button");
+                    button.type = "button";
+                    button.className = "quiz-option";
+                    button.textContent = String.fromCharCode(65 + index) + ". " + choice.name;
+                    button.addEventListener("click", () => {
+                        if (answered) return;
+                        selectedAnimal = choice;
+                        optionsBox.querySelectorAll(".quiz-option").forEach(option => {
+                            option.classList.remove("selected");
+                        });
+                        button.classList.add("selected");
+                        checkButton.disabled = false;
+                    });
+                    optionsBox.appendChild(button);
+                });
+            }
+
+            checkButton.addEventListener("click", () => {
+                if (!selectedAnimal || answered) return;
+                answered = true;
+                const correctAnimal = questions[questionIndex];
+                const optionButtons = [...optionsBox.querySelectorAll(".quiz-option")];
+
+                optionButtons.forEach((button, index) => {
+                    const choiceName = button.textContent.slice(3);
+                    if (choiceName === correctAnimal.name) button.classList.add("correct");
+                    if (choiceName === selectedAnimal.name && selectedAnimal !== correctAnimal) {
+                        button.classList.add("wrong");
+                    }
+                    button.disabled = true;
+                });
+
+                if (selectedAnimal === correctAnimal) {
+                    score++;
+                    feedback.textContent = "✓ Chính xác! Bạn đã nhận diện đúng.";
+                    feedback.style.color = "#28743b";
+                } else {
+                    feedback.textContent = "Chưa chính xác! Đáp án đúng là: " + correctAnimal.name + ".";
+                    feedback.style.color = "#b04436";
+                }
+
+                scoreLabel.textContent = "Điểm: " + score + "/5";
+                progressBar.style.width = ((questionIndex + 1) / 5 * 100) + "%";
+                progress.setAttribute("aria-valuenow", String(questionIndex + 1));
+                checkButton.disabled = true;
+                nextButton.disabled = false;
+            });
+
+            nextButton.addEventListener("click", () => {
+                if (!answered) return;
+                if (questionIndex < 4) {
+                    questionIndex++;
+                    renderQuestion();
+                } else {
+                    playArea.style.display = "none";
+                    resultBox.classList.add("show");
+                    finalScore.textContent = score + "/5";
+                    resultMessage.textContent = score === 5
+                        ? "Xuất sắc! Bạn nhận diện rất tốt các loài động vật quý hiếm."
+                        : score >= 3
+                            ? "Rất tốt! Hãy tiếp tục tìm hiểu để nhận diện thêm nhiều loài động vật."
+                            : "Đừng nản nhé! Bạn có thể xem lại danh sách động vật và thử sức lần nữa.";
+                }
+            });
+
+            restartButton.addEventListener("click", startQuiz);
+            startQuiz();
+        })();
+
+
+    </script>
+</body>
+</html>
